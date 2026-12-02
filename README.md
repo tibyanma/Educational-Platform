@@ -55,3 +55,10 @@ This project was developed to practice web application development, database des
 Note
 
 This is an academic project developed for educational purposes.
+
+![image alt](https://github.com/tibyanma/Educational-Platform/blob/2a7a4104bb3da3fbe36d79045a7030ae4fa8df08/Ahfad1.png)
+![image alt](https://github.com/tibyanma/Educational-Platform/blob/2a7a4104bb3da3fbe36d79045a7030ae4fa8df08/Ahfad6.png)
+![image alt](https://github.com/tibyanma/Educational-Platform/blob/2a7a4104bb3da3fbe36d79045a7030ae4fa8df08/Ahfad2.png)
+![image alt](https://github.com/tibyanma/Educational-Platform/blob/2a7a4104bb3da3fbe36d79045a7030ae4fa8df08/Ahfad5.png)
+![image alt](https://github.com/tibyanma/Educational-Platform/blob/2a7a4104bb3da3fbe36d79045a7030ae4fa8df08/Ahfad3.png)
+![image alt](https://github.com/tibyanma/Educational-Platform/blob/2a7a4104bb3da3fbe36d79045a7030ae4fa8df08/Ahfad4.png)
